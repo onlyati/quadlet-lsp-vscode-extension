@@ -4,19 +4,19 @@ set -euo pipefail
 # ------------------------------------------------------------------------------
 # Configuration
 # ------------------------------------------------------------------------------
-target_version="0.8.0"
+target_version="0.9.0"
 target_architectures=("darwin-amd64" "darwin-arm64" "linux-amd64" "linux-arm64" "windows-amd64" "windows-arm64")
 target_url="https://github.com/onlyati/quadlet-lsp/releases/download/v${target_version}"
 
 # SHA256 of the release archives for target_version. Update together with it,
 # the values are listed in quadlet-lsp_<version>_checksums.txt of the release.
 declare -A target_checksums=(
-  ["darwin-amd64"]="0ab49764d1e9c1e2f745f9e11ed74bd03d4a1f1ee8ea3ec2fb28eb0d1efa35ff"
-  ["darwin-arm64"]="926a169a3b30f4b8d54102c121b60a40b7c9a4970cffd827998b38816561a80d"
-  ["linux-amd64"]="04390988f41a0dde6b0eaeadc6be5e6e61ef5061fa33a0c2754bd76547fb53de"
-  ["linux-arm64"]="0319cbd834233e3192c0550ec2911585d60c3640bf292f48ba89d816205fffad"
-  ["windows-amd64"]="6cac29daf64e5a9901e541e4725df292dd992a9cd3b3b3f49c3162c56992e744"
-  ["windows-arm64"]="2b12950755f0c7e8163a7dc79df4296f99dc46f1e84a896a0485ba889db91e86"
+  ["darwin-amd64"]="fefb1e59eff8566eeda30cce7c6daf1527a943b1e3d5bb29eb53dd846346563e"
+  ["darwin-arm64"]="fdffb89cfa1af69f7fb2eb0d143f705eef0524885039e3759bf4c3f358fd5515"
+  ["linux-amd64"]="deefd4b987811c24215d6f632ca869e2d47e8fb1052a242ea075d3f9470db4ba"
+  ["linux-arm64"]="19e7b236d22e45990c1acdb516d4d9c6a00f051f1374920e4edbf240f9e0f627"
+  ["windows-amd64"]="bf10e1663c39a955ea6d31253556e43989f98a9bed5f2373dcee002183efff59"
+  ["windows-arm64"]="c7dc4fd8cc8f012b49e906c24f56c793c679dc3954c669bbbaf0572c1b39ee89"
 )
 
 # ------------------------------------------------------------------------------
